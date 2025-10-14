@@ -41,6 +41,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_native_splash: ^2.4.0 # Añade esta línea
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -65,3 +66,9 @@ flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
   image_path: "assets/icon/gorjeo.png"
+
+flutter_native_splash:
+  color: "#FFFFFF" # Color de fondo de la pantalla de inicio
+  image: assets/icon/gorjeo.png # Ruta a tu ícono
+  android: true
+  ios: true
